@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>马年新春中国象棋 - 技能版</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/board.css">
+    <link rel="stylesheet" href="css/effects.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- 游戏标题 -->
+        <header class="game-header">
+            <h1 class="game-title">
+                <span class="horse-icon">🐴</span>
+                马年新春中国象棋
+                <span class="horse-icon">🐴</span>
+            </h1>
+            <p class="game-subtitle">技能版 - 红方对战AI</p>
+        </header>
+
+        <!-- 游戏主区域 -->
+        <main class="game-main">
+            <!-- 左侧信息面板 -->
+            <aside class="info-panel">
+                <div class="info-card">
+                    <h3>回合信息</h3>
+                    <div id="player-info" class="player-info">未选择阵营</div>
+                    <div id="turn-display" class="turn-display turn-red">红方回合</div>
+                    <div id="ai-thinking" class="ai-thinking" style="display: none;">
+                        <span class="thinking-icon">🤔</span>
+                        AI思考中...
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <h3>游戏控制</h3>
+                    <div class="control-buttons">
+                        <button id="restart-button" class="btn btn-primary">🔄 重新开始</button>
+                        <button id="undo-button" class="btn btn-secondary">↩️ 悔棋</button>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <h3>游戏规则</h3>
+                    <ul class="rules-list">
+                        <li>选择红方或黑方开始游戏</li>
+                        <li>红方总是先手</li>
+                        <li>两个士存在时，将帅有护盾</li>
+                        <li>每回合可随机选择一个技能</li>
+                        <li>技能仅当回合有效，用完即止</li>
+                        <li>吃子后会有小马欢呼特效</li>
+                        <li>AI会使用技能对抗你</li>
+                    </ul>
+                </div>
+            </aside>
+
+            <!-- 中间棋盘区域 -->
+            <div class="board-container">
+                <div id="chess-board" class="chess-board">
+                    <!-- 棋盘将由JavaScript动态生成 -->
+                </div>
+            </div>
+
+            <!-- 右侧装饰区域 -->
+            <aside class="decoration-panel">
+                <div class="decoration-card">
+                    <div class="new-year-decoration">
+                        <div class="lantern">🏮</div>
+                        <div class="cloud">☁️</div>
+                        <div class="lantern">🏮</div>
+                    </div>
+                    <div class="new-year-message">
+                        <p>🎊 新年快乐 🎊</p>
+                        <p>🐴 马年大吉 🐴</p>
+                        <p>🎆 万事如意 🎆</p>
+                    </div>
+                </div>
+
+                <div class="decoration-card">
+                    <h3>技能说明</h3>
+                    <div class="skill-types">
+                        <div class="skill-type-item">
+                            <span class="skill-type-icon">⚔️</span>
+                            <span class="skill-type-name">进攻类</span>
+                            <span class="skill-type-desc">强力攻击敌方</span>
+                        </div>
+                        <div class="skill-type-item">
+                            <span class="skill-type-icon">🛡️</span>
+                            <span class="skill-type-name">防守类</span>
+                            <span class="skill-type-desc">保护己方棋子</span>
+                        </div>
+                        <div class="skill-type-item">
+                            <span class="skill-type-icon">🏃</span>
+                            <span class="skill-type-name">移动类</span>
+                            <span class="skill-type-desc">增强移动能力</span>
+                        </div>
+                        <div class="skill-type-item">
+                            <span class="skill-type-icon">✨</span>
+                            <span class="skill-type-name">特殊类</span>
+                            <span class="skill-type-desc">特殊战术效果</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </main>
+
+        <!-- 页脚 -->
+        <footer class="game-footer">
+            <p>© 2026 马年新春中国象棋技能版 | 祝您新年快乐，马到成功！</p>
+        </footer>
+    </div>
+
+    <!-- JavaScript文件 -->
+    <script src="js/board.js"></script>
+    <script src="js/pieces.js"></script>
+    <script src="js/rules.js"></script>
+    <script src="js/skills.js"></script>
+    <script src="js/ai.js"></script>
+    <script src="js/effects.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
